@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_fcmp_fiscal_year_cquote_inverse",
+  "source_file": "fcmp_examples.sas",
+  "source_blob_sha": "64df95555d09cab4931932811728e35835f538be",
+  "source_commit": "a6244e0dd12db49c8c0738a9d167443f325d386b",
+  "notes": "PROC FCMP fy(), cquote() and inverse() examples; script is the original file (line endings normalized to LF), no data needed."
+}

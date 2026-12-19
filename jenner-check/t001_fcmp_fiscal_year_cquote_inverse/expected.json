@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-12-19T10:56:21.995136Z",
+  "_captured_run_id": "r_a539ed845bfd40308e1708790b8cea68",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Function fy saved to work.funcs.time.",
+    "NOTE: Function cquote saved to work.funcs.string.",
+    "NOTE: Function inverse saved to work.funcs.subs.",
+    "NOTE: The data set WORK.FY has 1 observations and 2 variables.",
+    "NOTE: The data set WORK.INVERSE has 2 observations and 1 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
