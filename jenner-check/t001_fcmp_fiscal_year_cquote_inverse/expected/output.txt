@@ -1,0 +1,18 @@
+
+                                                   The FCMP Procedure
+
+  Output Library: work.funcs.time
+  User-defined Function: fy
+
+
+                                                   The FCMP Procedure
+
+  Output Library: work.funcs.string
+  User-defined Function: cquote
+
+
+                                                   The FCMP Procedure
+
+  Output Library: work.funcs.subs
+  User-defined Subroutine: inverse
+
